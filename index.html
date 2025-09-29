@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Kelurahan Neglasari</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="logo">
+                <img src="Neglasari.jpg" alt="Logo Kelurahan">
+                <h3>Kelurahan Neglasari</h3>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" data-category="kelembagaan" class="active">Kelembagaan</a></li>
+                    <li><a href="#" data-category="sumber_daya_manusia">Sumber Daya Manusia</a></li>
+                    <li><a href="#" data-category="sumber_daya_alam">Sumber Daya Alam</a></li>
+                    <li><a href="#" data-category="prasarana_sarana">Prasarana & Sarana</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <input type="text" id="searchInput" placeholder="Cari data...">
+            </header>
+
+            <div class="form-section">
+                <h2 id="categoryTitle">Kelembagaan</h2>
+                <form id="dataForm">
+                    <input type="hidden" name="aksi" id="aksi" value="tambah">
+                    <input type="hidden" name="id" id="dataId">
+                    <input type="hidden" name="category" id="dataCategory" value="kelembagaan">
+                    
+                    <div class="form-grid">
+                        </div>
+
+                    <button type="submit" id="submitBtn">Tambah Data</button>
+                </form>
+            </div>
+
+            <div class="table-section">
+                <table id="dataTable">
+                    <thead>
+                        </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
